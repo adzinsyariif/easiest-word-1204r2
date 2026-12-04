@@ -1,0 +1,67 @@
+{
+  "rounds": [
+    [
+      {
+        "a": "maelstrom",
+        "b": "afterglow",
+        "winner": "maelstrom",
+        "loser": "afterglow",
+        "margin": 2,
+        "reason": "Both words are evocative, but they strike different registers of intensity. \"Maelstrom\" is a powerful, kinetic word that captures a sense of chaotic energy and turbulence. It is physically resonant and carries a distinct, sharp sound profile. \"Afterglow\" is more atmospheric and melancholic, evocative of a fading warmth, but it feels slightly more common and sentimental. \"Maelstrom\" possesses a weight and sense of urgency that makes it a more compelling, singular choice.\n\nVERDICT: A\nMARGIN: 2"
+      },
+      {
+        "a": "psithurism",
+        "b": "widdershins",
+        "winner": "widdershins",
+        "loser": "psithurism",
+        "margin": 2,
+        "reason": "Both words are exquisite choices. *Psithurism* (the sound of wind in the trees) is evocative and onomatopoeic, offering a delicate, whispering texture. *Widdershins* (counter-clockwise or contrary to the natural course) carries a richer, more jagged folklore energy; it feels ancient, rhythmic, and physically tactile, implying a sense of subversion or magical movement. While *psithurism* is beautiful, *widdershins* possesses a more distinct \"charge\"\u2014it contains a sharp, memorable flavor that makes it linger longer in the mind.\n\nVERDICT: B\nMARGIN: 2"
+      },
+      {
+        "a": "susurrus",
+        "b": "limerence",
+        "winner": "susurrus",
+        "loser": "limerence",
+        "margin": 2,
+        "reason": "\"Susurrus\" is a sensory marvel, an onomatopoeic treasure that mimics the very sound it describes\u2014the soft rustle of wind or whispering leaves. It possesses a tactile, rhythmic quality that hits the ear with immediate, atmospheric grace.\n\n\"Limerence\" is a sophisticated, psychological term, but it suffers from being a \"clinical\" word; it requires a dictionary definition for most readers to grasp its specific nuance regarding obsessive infatuation. It lacks the immediate, visceral punch of its competitor. \"Susurrus\" performs its meaning the moment it is heard, requiring no intellectual labor to evoke its world.\n\nVERDICT: A\nMARGIN: 2"
+      },
+      {
+        "a": "fernweh",
+        "b": "catawampus",
+        "winner": "fernweh",
+        "loser": "catawampus",
+        "margin": 2,
+        "reason": "Entry A, *fernweh*, is a sophisticated, evocative German loanword capturing a profound \"farsickness\"\u2014a longing for places one has never been. It is a precise, melancholic, and beautiful concept that resonates deeply upon reading.\n\nEntry B, *catawampus*, is a whimsical, colloquial term for being askew or awry. While it possesses a fun, rhythmic sound, it feels more like a linguistic curiosity or a stylistic affectation rather than a word with the evocative weight or singular punch of *fernweh*. *Fernweh* carries a more poignant, universal human experience that lands with greater resonance.\n\nVERDICT: A\nMARGIN: 2"
+      }
+    ],
+    [
+      {
+        "a": "maelstrom",
+        "b": "widdershins",
+        "winner": "widdershins",
+        "loser": "maelstrom",
+        "margin": 2,
+        "reason": "Both words are evocative, but they operate in different registers. \"Maelstrom\" is a powerful, grand noun, but it is a relatively common literary choice for chaos or turbulence. \"Widdershins,\" conversely, is a linguistically delightful word that captures a specific, archaic, and slightly unsettling motion. It feels more deliberate and \"strange\" in the sense required by your criteria, possessing a rhythmic texture that \"maelstrom\" lacks. It is a word that stops a reader in their tracks to savor its movement.\n\nVERDICT: B\nMARGIN: 2"
+      },
+      {
+        "a": "susurrus",
+        "b": "fernweh",
+        "winner": "fernweh",
+        "loser": "susurrus",
+        "margin": 2,
+        "reason": "Both words are evocative, multisyllabic, and carry significant weight. *Susurrus* is a beautiful onomatopoeic word, capturing the gentle, rustling sound of whispering or wind. It is sensory and rhythmic. *Fernweh*, however, captures a far more complex and specific human ache\u2014the \"farsickness\" or longing for places one has never been. While *susurrus* is a triumph of sound, *fernweh* is a triumph of spirit, landing with a deeper, more poignant psychological resonance that lingers long after it is spoken. It is the more unexpected and profound choice.\n\nVERDICT: B\nMARGIN: 2"
+      }
+    ],
+    [
+      {
+        "a": "widdershins",
+        "b": "fernweh",
+        "winner": "fernweh",
+        "loser": "widdershins",
+        "margin": 2,
+        "reason": "*Widdershins* is a delightful piece of archaic vocabulary, evocative and rhythmic, but it functions primarily as an adverb of direction, feeling slightly restricted by its own eccentricity.\n\n*Fernweh*\u2014the German compound for \"farsickness\" or a longing for places one has never been\u2014is a powerhouse of a word. It captures a complex, bittersweet emotional state that English struggles to articulate without a full sentence. It strikes that rare balance of specific strangeness and universal resonance. It lands with a heavy, melancholic beauty that lingers far longer than the whimsical directionality of \"widdershins.\"\n\nVERDICT: B\nMARGIN: 2"
+      }
+    ]
+  ],
+  "champion": "fernweh"
+}
